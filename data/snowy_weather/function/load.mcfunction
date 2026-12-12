@@ -1,0 +1,1 @@
+gamerule minecraft:max_snow_accumulation_height 3

@@ -1,0 +1,15 @@
+{
+  "pack": {
+    "description": {
+      "translate": "description.snowy_weather",
+      "fallback": "Snow all over the world!",
+      "color": "#98daf0",
+      "bold": true
+    },
+    "min_format": [
+      121,
+      0
+    ],
+    "max_format": 121
+  }
+}
